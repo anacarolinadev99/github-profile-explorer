@@ -1,0 +1,52 @@
+@media (min-width: 64em) {
+    #root {
+        max-width: 90%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem 3rem;
+    }
+
+    body {
+        overflow-y: hidden;
+    }
+
+    h1 {
+        grid-column: span 2;
+    }
+
+    .container-busca {
+        justify-content: flex-start;
+        grid-column: span 2;
+    }
+
+    .container-historico {
+        grid-column: span 2;
+    }
+
+    .repos-container {
+        position: relative;
+        max-height: 35%;
+        overflow-y: scroll;
+        padding-right: 10px;
+    }
+
+    .repos-container::-webkit-scrollbar {
+        width: 5px;
+        border-radius: 1rem;
+        background-color: var(--cor-borda);
+    }
+
+    .repos-container::-webkit-scrollbar-thumb {
+        background-color: var(--cor-recentes);
+        border-radius: 1rem;
+    }
+
+    .repos-container h3 {
+        position: sticky;
+        text-align: center;
+        line-height: 3rem;
+        top: 0;
+        width: 100%;
+        background-color: var(--cor-fundo);
+    }
+}

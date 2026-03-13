@@ -1,0 +1,33 @@
+@media (min-width: 30em) {
+    html {
+        font-size: 56.25%;
+    }
+
+    .container-busca button {
+        width: 15rem;
+    }
+
+    .container-historico-botoes button {
+        font-size: 1.4rem;
+    }
+
+    #root {
+        align-items: flex-start;
+        max-width: 70rem;
+    }
+
+    .perfil-container img {
+        width: 15rem;
+        height: 15rem;
+        aspect-ratio: 1;
+    }
+
+    .info-perfil {
+        justify-content: space-around;
+    }
+
+    .info-perfil-numeros {
+        justify-content: flex-start;
+        gap: 5rem;
+    }
+}
