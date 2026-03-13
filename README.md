@@ -58,7 +58,7 @@ Durante o desenvolvimento deste projeto foram praticados conceitos como:
 ## Como rodar o projeto
 
 • Clone o repositório:
-git clone https://github.com/user/github-profile-explorer
+git clone https://github.com/anacarolinadev99/github-profile-explorer
 
 • Entre na pasta do projeto:
 cd github-profile-explorer
@@ -71,7 +71,7 @@ npm run dev
 
 ## Deploy
 
-Em breve
+link: https://github-profile-explorer-beta.vercel.app/
 
 ## Preview
 
